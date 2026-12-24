@@ -5,11 +5,14 @@ TARGETS=(
   "d106d6-prod:patroni-docreviewer"
   "d7abee-prod:patroni-foi"
   "04d1a3-prod:patroni-ffa"
+  "d7abee-prod:redis-main"
   "d106d6-test:patroni-docreviewer"
   "d7abee-test:patroni-foi"
   "04d1a3-test:patroni-ffa"
+  "d7abee-test:redis-main"
   "d106d6-dev:patroni-docreviewer"
   "d7abee-dev:patroni-foi"
+  "d7abee-dev:redis-main"
   "04d1a3-dev:patroni-ffa"
 )
 
